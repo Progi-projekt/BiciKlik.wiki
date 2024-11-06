@@ -1,0 +1,7 @@
+
+| Rev. | Opis promjene/dodatka | Autori | Datum |
+| :---: | --- | --- | --- |
+| 0.1 | Napravljen Dokumentacija.docx u folder Dokumentacija. | Ante Ivančić | 29.10.2024. |
+| 0.2 | Napisao prva dva poglavlja u Dokumentacija.docx. | Ante Ivančić | 31.10.2024. |
+| 0.3 | Napisao dio trećeg poglavlja i dnevnik sastajanja u Dokumentacija.docx. | Ante Ivančić | 2.11.2024. |
+| 1.1 | Napravio Wiki homepage, prva dva poglavlja, dnevnik promjena i dnevnik sastajanja. | Oliver Kreitmeyer | 6.11.2024. |
