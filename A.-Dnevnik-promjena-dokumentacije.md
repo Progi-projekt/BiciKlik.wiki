@@ -5,3 +5,4 @@
 | 0.2 | Napisao prva dva poglavlja u Dokumentacija.docx. | Ante Ivančić | 31.10.2024. |
 | 0.3 | Napisao dio trećeg poglavlja i dnevnik sastajanja u Dokumentacija.docx. | Ante Ivančić | 2.11.2024. |
 | 1.1 | Napravio Wiki homepage, prva dva poglavlja, dnevnik promjena i dnevnik sastajanja. | Oliver Kreitmeyer | 6.11.2024. |
+| 1.2 | Ispravak manjih gramatičkih pogrešaka i dodavanje informacija u dnevnik sastajanja | Ante Ivančić | 7.11.2024. |
