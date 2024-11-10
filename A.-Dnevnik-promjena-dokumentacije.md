@@ -8,3 +8,4 @@
 | 1.2 | Ispravak manjih gramatičkih pogrešaka i dodavanje informacija u dnevnik sastajanja. | Ante Ivančić | 7.11.2024. |
 | 1.3 | Napravio veliki dio trećeg poglavlja iz Dokumentacija.docx u Wiki i popravio tekst ispod slika. | Oliver Kreitmeyer | 9.11.2024. |
 | 1.4 | Ispravak manjih gramatičkih pogrešaka i dodavanje 2 nova sekvencijska dijagrama. | Ante Ivančić | 9.11.2024. |
+| 1.5 | Revizija dijagrama, dodan opis za dijagrame obrazaca upotrebe. | Ante Ivančić | 10.11.2024. |
