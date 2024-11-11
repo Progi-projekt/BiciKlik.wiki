@@ -63,3 +63,28 @@ Teme sastanka:
 > * Početna implementacija chat funkcije
 > * Rad na GitHub wikiju
 > * Dizajn chat funkcije, funkcionalnost newsfeeda
+
+<br></br>
+## 5. Sastanak
+Datum: 11. studenoga 2024.
+
+Prisustvovali: Matija Fauković, Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka:
+* Prezentacija ciljeva ostvarenih tijekom tjedna
+> * Mock ruta za newsfeed koja vraća primjere eventova
+> * Sekvencijski UML dijagrami za dvije implementirane funkcionalnosti
+> * Proučen OAuth standard
+> * Spojen newsfeed i backend
+> * Upogonjen prvi model baze i CRUD operacije, napravljen tutorial za bazu
+> * Proučeni socketi za chat
+> * Implementacija kostura OAuth na stranici za login
+* Postavljanje ciljeva za sljedeći tjedan
+> * Potpuna implementacija OAuth standarda
+> * Kreacija pravih (ne-hardkodiranih) eventova
+> * UML dijagram razreda
+> * Završetak 4. poglavlja dokumentacije
+> * Rad na indikaciji logina korisnika i personalizaciji stranice po korisniku
+> * CRUD operacije za ostale modele baze podataka
+> * Rudimentarna implementacija chat funkcije
+> * Dodavanje dinamičkog displaya eventova, primjena cookies za ulogirane usere
