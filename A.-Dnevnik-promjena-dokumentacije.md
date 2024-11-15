@@ -13,3 +13,4 @@
 | 1.7 | Napravio većinu četvrtog poglavlja u Wiki. | Egon Hajpek | 11.11.2024. |
 | 1.8 | Stavio tablice za 4.6 u Wiki. | Oliver Kreitmeyer | 12.11.2024. |
 | 1.9 | Ispravak manjih gramatičkih pogrešaka i dodavanje ažuriranog dijagrama razreda. | Ante Ivančić| 15.11.2024. |
+| 1.9 | Osvježavanje 4.6 poglavlja s aktualnim promjenama baze. | Marin Prusac | 15.11.2024. |
