@@ -10,5 +10,6 @@
 | 1.4 | Ispravak manjih gramatičkih pogrešaka i dodavanje 2 nova sekvencijska dijagrama. | Ante Ivančić | 9.11.2024. |
 | 1.5 | Revizija dijagrama, dodan opis za dijagrame obrazaca upotrebe. | Ante Ivančić | 10.11.2024. |
 | 1.6 | Dodan opis za sekvencijske dijagrame. Dodan dijagram razreda i njegov opis. | Ante Ivančić | 11.11.2024. |
-| 1.7 | Napravio velik dio četvrtog poglavlja u Wiki. | Egon Hajpek | 11.11.2024. |
+| 1.7 | Napravio većinu četvrtog poglavlja u Wiki. | Egon Hajpek | 11.11.2024. |
 | 1.8 | Stavio tablice za 4.6 u Wiki. | Oliver Kreitmeyer | 12.11.2024. |
+| 1.9 | Ispravak manjih gramatičkih pogrešaka i dodavanje ažuriranog dijagrama razreda. | Ante Ivančić| 15.11.2024. |
