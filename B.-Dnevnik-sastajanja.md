@@ -97,3 +97,18 @@ Prisustvovali: Matija Fauković, Andrej Filipčić, Egon Hajpek, Ante Ivančić,
 
 Teme sastanka: 
 > * Podjela poslova za II. ciklus
+
+<br></br>
+## 7. Sastanak
+Datum: 2. siječnja 2025.
+
+Prisustvovali: Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka: 
+> * Razrada frontend dijela za kreiranje ruta
+> * Baza podataka za kreiranje ruta
+> * GPX kompatibilnost
+> * Implementacija jednostavnog leaderboarda
+> * Dovršetak dokumentacijskih zadataka
+> * Razvoj osnovne funkcionalnosti za chat
+
