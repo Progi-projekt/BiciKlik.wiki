@@ -88,3 +88,12 @@ Teme sastanka:
 > * CRUD operacije za ostale modele baze podataka
 > * Rudimentarna implementacija chat funkcije
 > * Dodavanje dinamičkog displaya eventova, primjena cookies za ulogirane usere
+
+<br></br>
+## 6. Sastanak
+Datum: 10. prosinca 2024.
+
+Prisustvovali: Matija Fauković, Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka: 
+> * Podjela poslova za II. ciklus
