@@ -112,3 +112,26 @@ Teme sastanka:
 > * Dovršetak dokumentacijskih zadataka
 > * Razvoj osnovne funkcionalnosti za chat
 
+<br></br>
+## 8. Sastanak
+Datum: 9. siječnja 2025.
+
+Prisustvovali: Matija Fauković, Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka:
+* Prezentacija ciljeva ostvarenih tijekom tjedna
+> * Dodano spremanje slika stvorenih ruta
+> * Napravljen leaderboard
+> * Započet drugi dio dokumentacije projekta
+> * CSS dizajn stranice za kreaciju ruta
+> * Baza podataka spojena sa leaderboardom i prilagođena za kreaciju ruta
+> * Ostvarena funkcionalnost kreacije ruta te lokalni Google login
+> * Konceptualizacija chat funkcionalnosti
+* Postavljanje ciljeva za sljedeći tjedan
+> * Testiranje web aplikacije pomoću Seleniuma
+> * Rad na dokumentaciji i na review funkcionalnosti
+> * CSS dizajn leaderboarda i clicked event stranice
+> * Prilagodba baze podataka za admin funkcionalnosti
+> * Implementacija clickable waypointa u kreaciji rute
+> * Implementacija chat funkcionalnosti
+
