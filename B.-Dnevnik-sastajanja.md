@@ -135,3 +135,27 @@ Teme sastanka:
 > * Implementacija clickable waypointa u kreaciji rute
 > * Implementacija chat funkcionalnosti
 
+<br></br>
+## 9. Sastanak
+Datum: 13. siječnja 2025.
+
+Prisustvovali: Matija Fauković, Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka:
+* Prezentacija ciljeva ostvarenih tijekom tjedna
+> * Napravljena 2 test casea
+> * Dovršen leaderboard i route review funkcionalnost
+> * Nastavljen rad na 5. poglavlju dokumentacije
+> * CSS dizajn leaderboarda i review sustava, 404 page
+> * Napravljeni servisi za chat, leaderboard i review
+> * Testiran backend chata
+> * Dovršena funkcionalnost kreacije ruta
+* Postavljanje ciljeva za sljedeći tjedan
+> * Testiranje web aplikacije pomoću Seleniuma
+> * Rad na dokumentaciji
+> * Implementacija My Routes funkcionalnosti
+> * Dovršavanje funkcije kreacije događaja
+> * Implementacija organiser downgrade/upgrade
+> * Implementacija servisa za admin ulogu
+> * Autofill funkcionalnost za kreaciju ruta
+
