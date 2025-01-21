@@ -95,7 +95,7 @@ Datum: 10. prosinca 2024.
 
 Prisustvovali: Matija Fauković, Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
 
-Teme sastanka: 
+Teme sastanka:
 > * Podjela poslova za II. ciklus
 
 <br></br>
@@ -104,7 +104,7 @@ Datum: 2. siječnja 2025.
 
 Prisustvovali: Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
 
-Teme sastanka: 
+Teme sastanka:
 > * Razrada frontend dijela za kreiranje ruta
 > * Baza podataka za kreiranje ruta
 > * GPX kompatibilnost
@@ -124,11 +124,11 @@ Teme sastanka:
 > * Napravljen leaderboard
 > * Započet drugi dio dokumentacije projekta
 > * CSS dizajn stranice za kreaciju ruta
-> * Baza podataka spojena sa leaderboardom i prilagođena za kreaciju ruta
+> * Baza podataka spojena s leaderboardom i prilagođena za kreaciju ruta
 > * Ostvarena funkcionalnost kreacije ruta te lokalni Google login
 > * Konceptualizacija chat funkcionalnosti
 * Postavljanje ciljeva za sljedeći tjedan
-> * Testiranje web aplikacije pomoću Seleniuma
+> * Testiranje web aplikacije s pomoću Seleniuma
 > * Rad na dokumentaciji i na review funkcionalnosti
 > * CSS dizajn leaderboarda i clicked event stranice
 > * Prilagodba baze podataka za admin funkcionalnosti
@@ -151,11 +151,33 @@ Teme sastanka:
 > * Testiran backend chata
 > * Dovršena funkcionalnost kreacije ruta
 * Postavljanje ciljeva za sljedeći tjedan
-> * Testiranje web aplikacije pomoću Seleniuma
+> * Testiranje web aplikacije s pomoću Seleniuma
 > * Rad na dokumentaciji
 > * Implementacija My Routes funkcionalnosti
 > * Dovršavanje funkcije kreacije događaja
 > * Implementacija organiser downgrade/upgrade
 > * Implementacija servisa za admin ulogu
 > * Autofill funkcionalnost za kreaciju ruta
+
+<br></br>
+## 10. Sastanak
+Datum: 20. siječnja 2025.
+
+Prisustvovali: Andrej Filipčić, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka:
+* Prezentacija ciljeva ostvarenih tijekom tjedna
+> * Napravljeno 10 test caseovea
+> * Debug leaderboarda
+> * Napravljen CSS i layout za MyRoutes
+> * Prilagođena baza i napravljeni servisi za admin funkcionalnost
+> * Dovršen servis za chat
+> * Dovršena 5. i 6. cjelina dokumentacije
+> * Dodane opcije za save i unsave rute, dodan maksimum od 10 punktova u kreaciji ruta
+* Postavljanje ciljeva za sljedeći tjedan
+> * Bug fixing
+> * Dovršavanje kompletnog dizajna stranice
+> * Dodavanje neimplementiranih funkcionalnosti u bazu
+> * Dovršavanje chat funkcionalnosti
+> * Dovršavanje dokumentacije
 
