@@ -12,9 +12,9 @@
 | 1.6 | Dodan opis za sekvencijske dijagrame. Dodan dijagram razreda i njegov opis. | Ante Ivančić | 11.11.2024. |
 | 1.7 | Napravio većinu četvrtog poglavlja u Wiki. | Egon Hajpek | 11.11.2024. |
 | 1.8 | Stavio tablice za 4.6 u Wiki. | Oliver Kreitmeyer | 12.11.2024. |
-| 1.9 | Ispravak manjih gramatičkih pogrešaka i dodavanje ažuriranog dijagrama razreda. | Ante Ivančić| 15.11.2024. |
-| 1.9 | Osvježavanje 4.6 poglavlja s aktualnim promjenama baze. | Marin Prusac | 15.11.2024. |
-| 1.9 | Dodan dijagram razreda za arhitekturu sustava, Marinov ER dijagram baze & opisi za oba. | Ante Ivančić| 15.11.2024. |
+| 1.9.1 | Ispravak manjih gramatičkih pogrešaka i dodavanje ažuriranog dijagrama razreda. | Ante Ivančić| 15.11.2024. |
+| 1.9.2 | Osvježavanje 4.6 poglavlja s aktualnim promjenama baze. | Marin Prusac | 15.11.2024. |
+| 1.9.3 | Dodan dijagram razreda za arhitekturu sustava, Marinov ER dijagram baze & opisi za oba. | Ante Ivančić| 15.11.2024. |
 | 2.0 | Napisao 5. i započeo 6. poglavlje wikija. | Egon Hajpek| 19.01.2025. |
 | 2.1 | Napisao 7. poglavlje wikija. | Egon Hajpek| 21.01.2025. |
 | 2.2 | Ispravak gramatičkih pogrešaka i aktualizacija dokumentacije. | Ante Ivančić | 23.01.2025. |
