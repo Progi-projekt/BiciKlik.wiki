@@ -19,5 +19,6 @@
 | 2.1 | Napisao 7. poglavlje wikija. | Egon Hajpek| 21.01.2025. |
 | 2.2 | Ispravak gramatičkih pogrešaka i aktualizacija dokumentacije. | Ante Ivančić | 23.01.2025. |
 | 2.3 | Dodana tablica aktivnosti grupe. | Ante Ivančić | 23.01.2025. |
+| 2.4 | Ažurirana tablica aktivnosti grupe. | Ante Ivančić | 23.01.2025. |
 
 
