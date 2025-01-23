@@ -181,3 +181,35 @@ Teme sastanka:
 > * Dovršavanje chat funkcionalnosti
 > * Dovršavanje dokumentacije
 
+### Tablica aktivnosti
+|Aktivnost| Matija Fauković | Andrej Filipčić | Egon Hajpek | Ante Ivančić | Oliver Kreitmeyer | Marin Prusac | Petra Turković |
+|---------| :-------------: | :-------------: | :---------: | :----------: | :---------------: | :----------: | :------------: |
+|Upravljanje projektom|| 15 | 11 | 10 | 24 || 0.5 |
+|Opis projektnog zadatka|| 1 | 1 | 1 | 1 || 0.5 |
+|Funkcionalni zahtjevi|| 1 | 1 | 3 | 2 || 0.5 |
+|Opis pojedinih obrazaca|| 0 | 0 | 2 | 1 || 0 |
+|Dijagram obrazaca|| 0 | 0 | 1.5 | 0 || 0 |
+|Sekvencijski dijagrami|| 0 | 0 | 1.5 | 0 || 0 |
+|Opis ostalih zahtjeva|| 2 | 1 | 1 | 1 || 0.5 |
+|Arhitektura i dizajn sustava|| 3 | 0.5 | 0.5 | 2 || 1 |
+|Baza podataka|| 2 | 0 | 0.5 | 0 || 0 |
+|Dijagram razreda|| 0 | 0 | 2.5 | 0 || 0 |
+|Dijagram stanja|| 0 | 0.5 | 0 | 0 || 0 |
+|Dijagram aktivnosti|| 0 | 0.5 | 0 | 0 || 0 |
+|Dijagram komponenti|| 0 | 2 | 0 | 0 || 0 |
+|Korištene tehnologije i alati|| 10 | 10 | 7 | 15 || 0.5 |
+|Ispitivanje programskog rješenja|| 15 | 10 | 4 | 0 || 1 |
+|Dijagram razmještaja|| 0 | 2 | 0 | 0 || 0 |
+|Upute za puštanje u pogon|| 1.5 | 0 | 0 | 0 || 0 |
+|Dnevnik sastajanja|| 0 | 0 | 3.5 | 3 || 0 |
+|Zaključak i budući rad|| 1 | 0 | 0 | 0 || 0 |
+|Popis literature|| 1 | 0 | 0 | 0 || 0 |
+|Izrada aplikacije|| 135 | 54 | 70 | 125 || 50 |
+|Izrada početne stranice|| 0 | 0 | 0.5 | 0.5 || 3 |
+|Izrada baze podataka|| 0 | 0 | 0 | 0 || 0 |
+|Spajanje s bazom podataka|| 2 | 0.5 | 2 | 2 || 3 |
+|Izrada prezentacije|| 2 | 0 | 0 | 0 || 0 |
+|Deploy|| 30 | 0 | 0 | 10 || 0 |
+|Google autofill|| 0 | 0 | 0 | 16 || 0 |
+|Dizajn u Figmi | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+|Chat funkcionalnost || 0 | 0 | 0 | 0 || 0 |
