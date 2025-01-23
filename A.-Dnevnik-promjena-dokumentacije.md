@@ -5,7 +5,7 @@
 | 0.2 | Napisao prva dva poglavlja u Dokumentacija.docx. | Ante Ivančić | 31.10.2024. |
 | 0.3 | Napisao dio trećeg poglavlja i dnevnik sastajanja u Dokumentacija.docx. | Ante Ivančić | 2.11.2024. |
 | 1.1 | Napravio Wiki homepage, prva dva poglavlja, dnevnik promjena i dnevnik sastajanja. | Oliver Kreitmeyer | 6.11.2024. |
-| 1.2 | Ispravak manjih gramatičkih pogrešaka i dodavanje informacija u dnevnik sastajanja. | Ante Ivančić | 7.11.2024. |
+| 1.2 | Ispravak gramatičkih pogrešaka i dodavanje informacija u dnevnik sastajanja. | Ante Ivančić | 7.11.2024. |
 | 1.3 | Napravio veliki dio trećeg poglavlja iz Dokumentacija.docx u Wiki i popravio tekst ispod slika. | Oliver Kreitmeyer | 9.11.2024. |
 | 1.4 | Ispravak manjih gramatičkih pogrešaka i dodavanje 2 nova sekvencijska dijagrama. | Ante Ivančić | 9.11.2024. |
 | 1.5 | Revizija dijagrama, dodan opis za dijagrame obrazaca upotrebe. | Ante Ivančić | 10.11.2024. |
@@ -15,3 +15,7 @@
 | 1.9 | Ispravak manjih gramatičkih pogrešaka i dodavanje ažuriranog dijagrama razreda. | Ante Ivančić| 15.11.2024. |
 | 1.9 | Osvježavanje 4.6 poglavlja s aktualnim promjenama baze. | Marin Prusac | 15.11.2024. |
 | 1.9 | Dodan dijagram razreda za arhitekturu sustava, Marinov ER dijagram baze & opisi za oba. | Ante Ivančić| 15.11.2024. |
+| 2.0 | Napisao 5. i započeo 6. poglavlje wikija. | Egon Hajpek| 19.01.2025. |
+| 2.1 | Napisao 7. poglavlje wikija. | Egon Hajpek| 21.01.2025. |
+| 2.2 | Ispravak gramatičkih pogrešaka i aktualizacija dokumentacije. | Ante Ivančić | 23.01.2025. |
+
