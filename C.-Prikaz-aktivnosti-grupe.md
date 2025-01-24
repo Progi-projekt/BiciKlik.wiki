@@ -181,6 +181,24 @@ Teme sastanka:
 > * Dovršavanje chat funkcionalnosti
 > * Dovršavanje dokumentacije
 
+<br></br>
+## 11. Sastanak
+Datum: 24. siječnja 2025.
+
+Prisustvovali: Matija Fauković, Egon Hajpek, Ante Ivančić, Oliver Kreitmeyer, Marin Prusac, Petra Turković
+
+Teme sastanka:
+* Prezentacija ciljeva ostvarenih tijekom tjedna
+> * Bug fixing
+> * Napravljen CSS i dodana pozadina
+> * Prilagođena baza za evente, reviewove i admin funkcionalnosti
+> * Dovršeni socketi za chat, dodana provjera postoji li primatelj
+> * Dodan event search
+> * User ban funkcionalnost
+> * Selenium testiranje
+> * Dovršena 6., 7., 8., 9., A., B. i C. poglavlja dokumentacije
+> * Napravljena prezentacija
+
 ### Plan rada
 ![image](https://github.com/user-attachments/assets/a9b9fa47-f9dc-42fa-a0d5-cc82d7f55edf)
 ![image](https://github.com/user-attachments/assets/55b77368-bc39-4e76-bfac-2fab04a5486e)
