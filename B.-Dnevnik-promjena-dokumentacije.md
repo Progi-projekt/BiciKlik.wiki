@@ -21,6 +21,6 @@
 | 2.3 | Dodana tablica aktivnosti grupe. | Ante Ivančić | 23.01.2025. |
 | 2.4 | Ažurirana tablica aktivnosti grupe. | Ante Ivančić | 23.01.2025. |
 | 2.5 | Dodan Ganttov dijagram. | Oliver Kreitmeyer | 24.01.2025. |
-| 2.5 | Napisano 8. poglavlje. | Ante Ivančić| 24.01.2025. |
+| 2.5 | Napisano 8. poglavlje wikija. | Ante Ivančić| 24.01.2025. |
 
 
