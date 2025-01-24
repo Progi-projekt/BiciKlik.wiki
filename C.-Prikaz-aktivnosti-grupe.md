@@ -181,6 +181,12 @@ Teme sastanka:
 > * Dovršavanje chat funkcionalnosti
 > * Dovršavanje dokumentacije
 
+### Plan rada
+![image](https://github.com/user-attachments/assets/a9b9fa47-f9dc-42fa-a0d5-cc82d7f55edf)
+![image](https://github.com/user-attachments/assets/55b77368-bc39-4e76-bfac-2fab04a5486e)
+
+
+
 ### Tablica aktivnosti
 |Aktivnost| Matija Fauković | Andrej Filipčić | Egon Hajpek | Ante Ivančić | Oliver Kreitmeyer | Marin Prusac | Petra Turković |
 |---------| :-------------: | :-------------: | :---------: | :----------: | :---------------: | :----------: | :------------: |
