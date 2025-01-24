@@ -184,9 +184,9 @@ Teme sastanka:
 ### Tablica aktivnosti
 |Aktivnost| Matija Fauković | Andrej Filipčić | Egon Hajpek | Ante Ivančić | Oliver Kreitmeyer | Marin Prusac | Petra Turković |
 |---------| :-------------: | :-------------: | :---------: | :----------: | :---------------: | :----------: | :------------: |
-|Upravljanje projektom| 0 | 15 | 11 | 10 | 24 | 12 | 0.5 |
-|Opis projektnog zadatka| 0 | 1 | 1 | 1 | 1 | 1 | 0.5 |
-|Funkcionalni zahtjevi| 0 | 1 | 1 | 3 | 2 | 1 | 0.5 |
+|Upravljanje projektom| 7 | 15 | 11 | 10 | 24 | 12 | 10 |
+|Opis projektnog zadatka| 0 | 1 | 1 | 1 | 1 | 1 | 1 |
+|Funkcionalni zahtjevi| 0 | 1 | 1 | 3 | 2 | 1 | 1 |
 |Opis pojedinih obrazaca| 0 | 0 | 0 | 2 | 1 | 0 | 0 |
 |Dijagram obrazaca| 0 | 0 | 0 | 1.5 | 0 | 0 | 0 |
 |Sekvencijski dijagrami| 0 | 0 | 0 | 1.5 | 0 | 0 | 0 |
@@ -197,7 +197,7 @@ Teme sastanka:
 |Dijagram stanja| 0 | 0 | 0.5 | 0 | 0 | 0 | 0 |
 |Dijagram aktivnosti| 0 | 0 | 0.5 | 0 | 0 | 0 | 0 |
 |Dijagram komponenti| 0 | 0 | 2 | 0 | 0 | 0 | 0 |
-|Korištene tehnologije i alati| 5 | 10 | 10 | 7 | 15 | 8 | 0.5 |
+|Korištene tehnologije i alati| 5 | 10 | 10 | 7 | 15 | 8 | 9 |
 |Ispitivanje programskog rješenja| 3 | 15 | 10 | 4 | 0 | 5 | 1 |
 |Dijagram razmještaja| 0 | 0 | 2 | 0 | 0 | 0 | 0 |
 |Upute za puštanje u pogon| 0 | 1.5 | 0 | 0 | 0 | 5 | 0 |
@@ -212,4 +212,4 @@ Teme sastanka:
 |Deploy| 0 | 30 | 0 | 0 | 10 | 0 | 0 |
 |Google autofill| 0 | 0 | 0 | 0 | 16 | 0 | 0 |
 |Dizajn u Figmi | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
-|Chat funkcionalnost | 20 | 0 | 0 | 0 | 0 | 10 | 0 |
+|Chat funkcionalnost | 25 | 0 | 0 | 0 | 0 | 10 | 0 |
